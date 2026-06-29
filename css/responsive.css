@@ -1,0 +1,253 @@
+/* ==========================================================================
+   WanderVista Travels - Responsive Stylesheet
+   Media queries for various screen widths (1200px, 992px, 768px, 576px)
+   ========================================================================== */
+
+/* ==========================================================================
+   Breakpoint: 1200px (Large Screens / Desktops)
+   ========================================================================== */
+@media (max-width: 1200px) {
+  :root {
+    --max-width: 960px;
+  }
+
+  /* Hero Section */
+  .hero-content h1 {
+    font-size: 3.2rem;
+  }
+  
+  /* Features Grid */
+  .features-grid {
+    gap: 20px;
+  }
+  
+  /* Destinations Grid */
+  .destinations-grid {
+    gap: 20px;
+  }
+
+  /* Services Grid */
+  .services-preview-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  /* Gallery Grid */
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ==========================================================================
+   Breakpoint: 992px (Medium-Large Screens / Laptops)
+   ========================================================================== */
+@media (max-width: 992px) {
+  :root {
+    --max-width: 720px;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  /* Hero Section */
+  .hero-content h1 {
+    font-size: 2.8rem;
+  }
+  .hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 30px;
+  }
+
+  /* Search Bar */
+  .search-bar {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 20px;
+  }
+  .search-bar .btn {
+    grid-column: span 2;
+  }
+
+  /* Features Grid */
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  /* Destinations Grid */
+  .destinations-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Gallery Grid */
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+/* ==========================================================================
+   Breakpoint: 768px (Medium Screens / Tablets)
+   ========================================================================== */
+@media (max-width: 768px) {
+  :root {
+    --max-width: 540px;
+  }
+
+  /* Header and Navigation Hamburger Menu Logic */
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background-color: var(--text-dark);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 100px 40px;
+    gap: 30px;
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.2);
+    transition: var(--transition-slow);
+    z-index: 1000;
+  }
+
+  .nav-menu.active {
+    right: 0;
+  }
+
+  .nav-item a {
+    color: var(--white);
+    font-size: 1.2rem;
+  }
+
+  .header.sticky .nav-item a {
+    color: var(--white);
+  }
+
+  /* Set Hamburger lines white on mobile menu active */
+  .hamburger.active span {
+    background-color: var(--white) !important;
+  }
+
+  /* Hero Section */
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+  .hero-content p {
+    font-size: 1.1rem;
+  }
+  .hero-btns {
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 300px;
+  }
+  .hero-btns .btn {
+    width: 100%;
+  }
+
+  /* Testimonials */
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  /* Contact page details & form */
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  /* About page timeline */
+  .timeline::before {
+    left: 20px !important;
+  }
+  .timeline-item {
+    width: 100% !important;
+    padding-left: 50px !important;
+    padding-right: 0 !important;
+    text-align: left !important;
+  }
+  .timeline-item:nth-child(even) {
+    left: 0 !important;
+  }
+  .timeline-item::after {
+    left: 20px !important;
+    transform: translateX(-50%) !important;
+  }
+}
+
+/* ==========================================================================
+   Breakpoint: 576px (Small Screens / Mobile Phones)
+   ========================================================================== */
+@media (max-width: 576px) {
+  :root {
+    --max-width: 100%;
+  }
+
+  .section {
+    padding: 50px 0;
+  }
+
+  .section-header h2 {
+    font-size: 2rem;
+  }
+
+  /* Search Bar */
+  .search-bar {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 15px;
+    margin-top: -40px;
+  }
+  .search-bar .btn {
+    grid-column: span 1;
+    margin-top: 10px;
+  }
+
+  /* Features Grid */
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Destinations Grid */
+  .destinations-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Services Grid */
+  .services-preview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Gallery Grid */
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  /* CTA */
+  .cta-content h2 {
+    font-size: 2rem;
+  }
+  
+  /* Logo */
+  .logo-link {
+    max-width: 200px;
+  }
+}

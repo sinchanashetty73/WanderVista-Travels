@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover beautiful destinations with WanderVista Travels. We offer affordable tour packages, hotel reservations, flight bookings, and personalized travel planning.">
+  <meta name="keywords" content="travel agency, tour packages, flight bookings, hotel reservations, holiday planning, Bali, Paris, Switzerland, adventure trips">
+  <meta name="author" content="WanderVista Travels">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.wandervistatravels.com/">
+  <meta property="og:title" content="WanderVista Travels - Explore the World, Create Memories">
+  <meta property="og:description" content="Discover affordable tour packages, hotels, flights, and customized travel services. Book your dream vacation with us today.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="WanderVista Travels - Explore the World, Create Memories">
+  <meta property="twitter:description" content="Discover affordable tour packages, hotels, flights, and customized travel services. Book your dream vacation with us today.">
+  
+  <title>WanderVista Travels - Explore the World, Create Memories</title>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="header">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo-link" aria-label="WanderVista Travels Home Page">
+        <img src="images/logo.svg" alt="WanderVista Travels Logo" class="logo-img">
+      </a>
+      
+      <!-- Desktop Navigation Menu -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li class="nav-item"><a href="index.html" class="active">Home</a></li>
+          <li class="nav-item"><a href="about.html">About</a></li>
+          <li class="nav-item"><a href="services.html">Services</a></li>
+          <li class="nav-item"><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <!-- Hamburger Menu for Mobile -->
+      <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Welcome Banner">
+      <!-- Background Video -->
+      <video autoplay muted loop playsinline class="hero-video" poster="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80">
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-beautiful-beach-and-ocean-waves-43187-large.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+      
+      <div class="hero-content">
+        <h1>Explore the World, Create Memories</h1>
+        <p>Your journey begins here. Discover beautiful destinations, customized tour packages, and travel experiences designed around you.</p>
+        <div class="hero-btns">
+          <a href="services.html" class="btn btn-primary">Explore Tours <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="contact.html" class="btn btn-outline">Contact Us <i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section" aria-label="Trip Search Finder">
+      <div class="container">
+        <form class="search-bar" action="services.html" method="GET">
+          <div class="search-group">
+            <label for="search-destination"><i class="fa-solid fa-location-dot"></i> Destination</label>
+            <div class="search-input-wrapper">
+              <select id="search-destination" name="destination" aria-label="Select destination" required>
+                <option value="" disabled selected>Where are you going?</option>
+                <option value="bali">Bali, Indonesia</option>
+                <option value="paris">Paris, France</option>
+                <option value="maldives">Maldives</option>
+                <option value="dubai">Dubai, UAE</option>
+                <option value="switzerland">Switzerland</option>
+                <option value="kyoto">Kyoto, Japan</option>
+              </select>
+            </div>
+          </div>
+          <div class="search-group">
+            <label for="search-date"><i class="fa-solid fa-calendar-days"></i> Travel Date</label>
+            <div class="search-input-wrapper">
+              <input type="date" id="search-date" name="date" required>
+            </div>
+          </div>
+          <div class="search-group">
+            <label for="search-travelers"><i class="fa-solid fa-users"></i> Travelers</label>
+            <div class="search-input-wrapper">
+              <select id="search-travelers" name="travelers" aria-label="Select number of travelers" required>
+                <option value="1">1 Traveler</option>
+                <option value="2" selected>2 Travelers</option>
+                <option value="3">3 Travelers</option>
+                <option value="4">4 Travelers</option>
+                <option value="5+">5+ Travelers</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-secondary btn-block">Search <i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section" aria-labelledby="why-choose-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="why-choose-title">Why Choose WanderVista</h2>
+          <p>We pride ourselves on offering unforgettable travel experiences with client safety, budget, and customization in mind.</p>
+        </div>
+        
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-wallet"></i>
+            </div>
+            <h3>Affordable Packages</h3>
+            <p>High-quality itineraries at standard competitive pricing to give you the best value for your budget.</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <h3>24/7 Support</h3>
+            <p>Our dedicated support team is available round-the-clock to assist you with any questions or assistance you need.</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <h3>Trusted Guides</h3>
+            <p>Local licensed tour guides who bring history, culture, and hidden sights straight to your itineraries.</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-map-location-dot"></i>
+            </div>
+            <h3>Best Destinations</h3>
+            <p>A handpicked selection of top global destinations covering relaxing beaches, historic sites, and action-filled paths.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Destinations Section -->
+    <section class="section section-bg" aria-labelledby="destinations-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="destinations-title">Popular Destinations</h2>
+          <p>Discover some of our most requested and highly-rated itineraries around the globe.</p>
+        </div>
+        
+        <div class="destinations-grid">
+          <!-- Bali -->
+          <article class="destination-card">
+            <div class="destination-img-wrapper">
+              <span class="destination-badge">Tropical</span>
+              <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Scenic view of temples and beaches in Bali" class="destination-img" loading="lazy">
+              <span class="destination-price">$799+</span>
+            </div>
+            <div class="destination-content">
+              <div class="destination-meta">
+                <i class="fa-solid fa-location-dot"></i> Bali, Indonesia
+              </div>
+              <h3>Wonders of Bali</h3>
+              <p>Explore gorgeous sand beaches, ancient clifftop temples, tropical rain forests, and rich cultural heritage.</p>
+              <a href="contact.html?destination=bali" class="btn btn-primary btn-block">Book Now <i class="fa-solid fa-bookmark"></i></a>
+            </div>
+          </article>
+
+          <!-- Paris -->
+          <article class="destination-card">
+            <div class="destination-img-wrapper">
+              <span class="destination-badge">Romantic</span>
+              <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Eiffel Tower standing over Paris skyline" class="destination-img" loading="lazy">
+              <span class="destination-price">$999+</span>
+            </div>
+            <div class="destination-content">
+              <div class="destination-meta">
+                <i class="fa-solid fa-location-dot"></i> Paris, France
+              </div>
+              <h3>Romance in Paris</h3>
+              <p>Immerse yourself in arts, fashion, world-class gastronomy, historic museums, and the iconic Eiffel Tower views.</p>
+              <a href="contact.html?destination=paris" class="btn btn-primary btn-block">Book Now <i class="fa-solid fa-bookmark"></i></a>
+            </div>
+          </article>
+
+          <!-- Maldives -->
+          <article class="destination-card">
+            <div class="destination-img-wrapper">
+              <span class="destination-badge">Luxury</span>
+              <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80" alt="Maldives private water villas in crystal-clear water" class="destination-img" loading="lazy">
+              <span class="destination-price">$1,499+</span>
+            </div>
+            <div class="destination-content">
+              <div class="destination-meta">
+                <i class="fa-solid fa-location-dot"></i> Maldives
+              </div>
+              <h3>Maldives Paradise</h3>
+              <p>Relax in premium overwater bungalows, swim in turquoise waters, and discover pristine coral reefs.</p>
+              <a href="contact.html?destination=maldives" class="btn btn-primary btn-block">Book Now <i class="fa-solid fa-bookmark"></i></a>
+            </div>
+          </article>
+
+          <!-- Dubai -->
+          <article class="destination-card">
+            <div class="destination-img-wrapper">
+              <span class="destination-badge">Modern</span>
+              <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" alt="Burj Khalifa towering over Dubai skyline" class="destination-img" loading="lazy">
+              <span class="destination-price">$899+</span>
+            </div>
+            <div class="destination-content">
+              <div class="destination-meta">
+                <i class="fa-solid fa-location-dot"></i> Dubai, UAE
+              </div>
+              <h3>Dubai Horizons</h3>
+              <p>Experience towering architectural marvels, thrilling desert safaris, and luxury retail experiences.</p>
+              <a href="contact.html?destination=dubai" class="btn btn-primary btn-block">Book Now <i class="fa-solid fa-bookmark"></i></a>
+            </div>
+          </article>
+
+          <!-- Switzerland -->
+          <article class="destination-card">
+            <div class="destination-img-wrapper">
+              <span class="destination-badge">Scenic</span>
+              <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80" alt="Alpine village nestled in the snowy Switzerland mountains" class="destination-img" loading="lazy">
+              <span class="destination-price">$1,299+</span>
+            </div>
+            <div class="destination-content">
+              <div class="destination-meta">
+                <i class="fa-solid fa-location-dot"></i> Switzerland
+              </div>
+              <h3>Swiss Alps Escape</h3>
+              <p>Journey through snow-capped alpine mountains, glacier lakes, and charming valley villages.</p>
+              <a href="contact.html?destination=switzerland" class="btn btn-primary btn-block">Book Now <i class="fa-solid fa-bookmark"></i></a>
+            </div>
+          </article>
+
+          <!-- Kyoto -->
+          <article class="destination-card">
+            <div class="destination-img-wrapper">
+              <span class="destination-badge">Heritage</span>
+              <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="Traditional Japanese pagoda with cherry blossoms in Kyoto" class="destination-img" loading="lazy">
+              <span class="destination-price">$1,099+</span>
+            </div>
+            <div class="destination-content">
+              <div class="destination-meta">
+                <i class="fa-solid fa-location-dot"></i> Kyoto, Japan
+              </div>
+              <h3>Kyoto Cherry Blossom</h3>
+              <p>Explore traditional wooden temples, pristine zen gardens, historic geisha districts, and cherry blossoms.</p>
+              <a href="contact.html?destination=kyoto" class="btn btn-primary btn-block">Book Now <i class="fa-solid fa-bookmark"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Preview Section -->
+    <section class="section" aria-labelledby="services-preview-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="services-preview-title">Our Services</h2>
+          <p>We provide full-service travel booking and support to ensure your travels are hassle-free and comfortable.</p>
+        </div>
+
+        <div class="services-preview-grid">
+          <!-- Service 1 -->
+          <div class="service-preview-card">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80" alt="Travelers hiking on a scenic path" class="service-preview-img" loading="lazy">
+            <div class="service-preview-content">
+              <div class="service-preview-icon">
+                <i class="fa-solid fa-suitcase"></i>
+              </div>
+              <h3>Tour Packages</h3>
+              <p>Fully organized group and private tours with guides, hotels, and custom schedules.</p>
+              <a href="services.html" class="service-preview-link">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-preview-card">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="Airplane taking off into the clouds" class="service-preview-img" loading="lazy">
+            <div class="service-preview-content">
+              <div class="service-preview-icon">
+                <i class="fa-solid fa-plane"></i>
+              </div>
+              <h3>Flight Booking</h3>
+              <p>Competitive fares and easy booking across global domestic and international routes.</p>
+              <a href="services.html" class="service-preview-link">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-preview-card">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="Luxury hotel room lobby area" class="service-preview-img" loading="lazy">
+            <div class="service-preview-content">
+              <div class="service-preview-icon">
+                <i class="fa-solid fa-hotel"></i>
+              </div>
+              <h3>Hotel Reservation</h3>
+              <p>Book luxury stays, boutique hotels, and villas worldwide at the best negotiated rates.</p>
+              <a href="services.html" class="service-preview-link">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-preview-card">
+            <img src="https://i.pinimg.com/736x/f9/aa/3a/f9aa3ae193debe69bdaa028e31f80791.jpg" alt="White water rafting adventure" class="service-preview-img" loading="lazy">
+            <div class="service-preview-content">
+              <div class="service-preview-icon">
+                <i class="fa-solid fa-mountain-sun"></i>
+              </div>
+              <h3>Adventure Trips</h3>
+              <p>Thrilling trekking, hiking, river rafting, and skydiving tours for adrenaline seekers.</p>
+              <a href="services.html" class="service-preview-link">Learn More <i class="fa-solid fa-arrow-right-long"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials Section -->
+    <section class="section section-bg" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="testimonials-title">What Our Travelers Say</h2>
+          <p>Read about the memorable experiences shared by our global travel community.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <article class="testimonial-card">
+            <i class="fa-solid fa-quote-right testimonial-quote-icon"></i>
+            <div class="testimonial-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Our honeymoon trip to the Maldives was unforgettable. The water villas were gorgeous, and the entire transfer logistics were completely seamless. Recommended!"</p>
+            <div class="testimonial-profile">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150&q=80" alt="Sarah Johnson" class="testimonial-avatar" loading="lazy">
+              <div class="testimonial-info">
+                <h4>Sarah Johnson</h4>
+                <span>Traveler</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonial 2 -->
+          <article class="testimonial-card">
+            <i class="fa-solid fa-quote-right testimonial-quote-icon"></i>
+            <div class="testimonial-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Excellent service and affordable tour packages. The Swiss Alps escape was organized perfectly. The local guide was very knowledgeable."</p>
+            <div class="testimonial-profile">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&h=150&q=80" alt="David Wilson" class="testimonial-avatar" loading="lazy">
+              <div class="testimonial-info">
+                <h4>David Wilson</h4>
+                <span>Explorer</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonial 3 -->
+          <article class="testimonial-card">
+            <i class="fa-solid fa-quote-right testimonial-quote-icon"></i>
+            <div class="testimonial-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"I highly recommend WanderVista Travels for family vacations. They tailored the Kyoto trip to fit kids and elderly family needs without rushing."</p>
+            <div class="testimonial-profile">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&h=150&q=80" alt="Emily Brown" class="testimonial-avatar" loading="lazy">
+              <div class="testimonial-info">
+                <h4>Emily Brown</h4>
+                <span>Family Traveler</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Travel Gallery Section -->
+    <section class="section" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="gallery-title">Our Travel Gallery</h2>
+          <p>A visual display of the beautiful places, activities, and memories created by our guests.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <!-- Img 1 -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="Tropical sandy beach" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-umbrella-beach"></i>
+              <h4>Beaches</h4>
+            </div>
+          </div>
+          <!-- Img 2 -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80" alt="Majestic green mountain peaks" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-mountain"></i>
+              <h4>Mountains</h4>
+            </div>
+          </div>
+          <!-- Img 3 -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1455587734955-081b22074882?auto=format&fit=crop&w=600&q=80" alt="Cascading tropical waterfall" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-water"></i>
+              <h4>Waterfalls</h4>
+            </div>
+          </div>
+          <!-- Img 4 -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=600&q=80" alt="Sunlight streaming through tall forest trees" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-tree"></i>
+              <h4>Forests</h4>
+            </div>
+          </div>
+          <!-- Img 5 -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=600&q=80" alt="Peaceful mountain lake at sunset" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-ship"></i>
+              <h4>Lakes</h4>
+            </div>
+          </div>
+          <!-- Img 6 -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1482862549707-f63cb32c5fd9?auto=format&fit=crop&w=600&q=80" alt="Cabin covered in winter snow" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-snowflake"></i>
+              <h4>Snow</h4>
+            </div>
+          </div>
+          <!-- Img 7 -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=600&q=80" alt="Rock climber ascending a steep cliff face" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-person-hiking"></i>
+              <h4>Adventure</h4>
+            </div>
+          </div>
+          <!-- Img 8 -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=600&q=80" alt="Camel caravan traversing sand dunes at sunset" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-sun-plant-wilt"></i>
+              <h4>Desert Safari</h4>
+            </div>
+          </div>
+          <!-- Img 9 -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1514539079130-25950c84af65?auto=format&fit=crop&w=600&q=80" alt="Beautiful historic architecture in Europe" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-landmark"></i>
+              <h4>Culture</h4>
+            </div>
+          </div>
+          <!-- Img 10 -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=600&q=80" alt="Modern city skyscrapers lit up at night" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-city"></i>
+              <h4>Skylines</h4>
+            </div>
+          </div>
+          <!-- Img 11 -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80" alt="Sun loungers by a luxury infinity pool" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-spa"></i>
+              <h4>Luxury Resorts</h4>
+            </div>
+          </div>
+          <!-- Img 12 -->
+          <div class="gallery-item">
+            <img src="https://i.pinimg.com/736x/e3/62/50/e362509565f0cfbafa09a626c78876f8.jpg" alt="Sun setting over a scenic green valley" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-mountain-sun"></i>
+              <h4>Sunsets</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="cta-section" aria-label="Book Dream Vacation">
+      <div class="container cta-content">
+        <h2>Book Your Dream Vacation</h2>
+        <p>Contact our travel specialists today to tailor an itinerary that matches your wanderlust desires perfectly.</p>
+        <a href="contact.html" class="btn btn-accent btn-lg">Plan Your Trip <i class="fa-solid fa-calendar-check"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <!-- Col 1: Logo & Info -->
+      <div class="footer-col footer-logo-desc">
+        <a href="index.html" class="footer-logo" aria-label="WanderVista Travels Home Page">
+          <!-- Inline SVG for logo footer coloring -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 60" width="220" height="45">
+            <circle cx="30" cy="30" r="22" fill="none" stroke="#26A69A" stroke-width="2"/>
+            <ellipse cx="30" cy="30" rx="10" ry="22" fill="none" stroke="#26A69A" stroke-width="1" stroke-opacity="0.6" stroke-dasharray="2,2"/>
+            <line x1="8" y1="30" x2="52" y2="30" stroke="#26A69A" stroke-width="1" stroke-opacity="0.6"/>
+            <path d="M12 42 C 22 42, 34 32, 45 22" fill="none" stroke="#FFC107" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M30 14 C23.5 14 18.5 19 18.5 25.5 C18.5 32.5 30 44 30 44 C30 44 41.5 32.5 41.5 25.5 C41.5 19 36.5 14 30 14 Z M30 29.5 C27.8 29.5 26 27.7 26 25.5 C26 23.3 27.8 21.5 30 21.5 C32.2 21.5 34 23.3 34 25.5 C34 27.7 32.2 29.5 30 29.5 Z" fill="#1565C0"/>
+            <path d="M44 17 L50 20 L45 25 L45 22 Z" fill="#FFC107"/>
+            <text x="65" y="34" font-family="'Poppins', sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">Wander<tspan fill="#26A69A">Vista</tspan></text>
+            <text x="65" y="48" font-family="'Open Sans', sans-serif" font-weight="600" font-size="9" fill="#FFC107" letter-spacing="3.5">TRAVELS</text>
+          </svg>
+        </a>
+        <p>WanderVista Travels is a premier agency helping you discover beautiful destinations worldwide with customized packages, flights, and hotels.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Col 2: Quick Links -->
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+          <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Our Services</a></li>
+          <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Quick Services -->
+      <div class="footer-col">
+        <h3>Our Offerings</h3>
+        <ul class="footer-links">
+          <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Tour Packages</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Flight Booking</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Hotel Reservation</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Adventure Trips</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Newsletter -->
+      <div class="footer-col">
+        <h3>Newsletter</h3>
+        <form class="footer-newsletter-form">
+          <p>Subscribe to our newsletter to receive the latest updates, special deals, and travel advice.</p>
+          <div class="newsletter-input-group">
+            <input type="email" placeholder="Your Email Address" aria-label="Email for Newsletter Subscription" required>
+            <button type="submit" aria-label="Subscribe to Newsletter"><i class="fa-solid fa-paper-plane"></i></button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright -->
+    <div class="container footer-bottom">
+      <p>&copy; 2026 WanderVista Travels. All Rights Reserved. Explore the World, Create Memories.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top Button -->
+  <button class="scroll-top-btn" aria-label="Scroll back to top of the page">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- JS Scripts -->
+  <script src="js/script.js"></script>
+  <script src="js/validation.js"></script>
+</body>
+</html>
